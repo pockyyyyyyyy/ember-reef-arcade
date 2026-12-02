@@ -1,0 +1,18 @@
+[
+  {
+    "name": "1-action.jpg",
+    "query": "?shot=action&seed=23"
+  },
+  {
+    "name": "2-title.jpg",
+    "query": "?shot=title&seed=7"
+  },
+  {
+    "name": "3-upgrade.jpg",
+    "query": "?shot=upgrade&seed=7"
+  },
+  {
+    "name": "4-over.jpg",
+    "query": "?shot=over&seed=7"
+  }
+]
